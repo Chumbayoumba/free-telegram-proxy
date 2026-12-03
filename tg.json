@@ -6,12 +6,6 @@
     "type": "mtproto"
   },
   {
-    "server": "amsterdam.geodns.info",
-    "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
-    "type": "mtproto"
-  },
-  {
     "server": "186.246.4.174",
     "port": 8443,
     "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
@@ -30,6 +24,18 @@
     "type": "mtproto"
   },
   {
+    "server": "212.47.236.50",
+    "port": 38443,
+    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "type": "mtproto"
+  },
+  {
+    "server": "145.79.7.181",
+    "port": 8443,
+    "secret": "dd7fd89aa5690699c1375b20a11b6b75ba",
+    "type": "mtproto"
+  },
+  {
     "server": "cdn.divpal.com",
     "port": 8443,
     "secret": "dd71889eb517157210d61df330a5f11d95",
@@ -42,21 +48,15 @@
     "type": "mtproto"
   },
   {
-    "server": "145.79.7.181",
-    "port": 8443,
-    "secret": "dd7fd89aa5690699c1375b20a11b6b75ba",
-    "type": "mtproto"
-  },
-  {
-    "server": "212.47.236.50",
-    "port": 38443,
-    "secret": "ddca11911c0de0faffec7edbada55cab1e",
-    "type": "mtproto"
-  },
-  {
-    "server": "mkima.davay.click",
+    "server": "amsterdam.geodns.info",
     "port": 443,
-    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
+    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "type": "mtproto"
+  },
+  {
+    "server": "host.white-dns.info",
+    "port": 443,
+    "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
     "type": "mtproto"
   }
 ]
